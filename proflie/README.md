@@ -1,0 +1,1 @@
+DIVERSE is a Pan-Canadian research initiative dedicated to advancing forest management through an innovative approach emphasizing functional diversity and ecological connectivity. The project seeks to enhance forest resilience to global changes while fostering sustainable forest stewardship.
